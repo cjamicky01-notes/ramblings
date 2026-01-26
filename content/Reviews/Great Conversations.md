@@ -7,10 +7,17 @@ tags:
  - Entertainment
  - Book
  - Review
+ - Unread
  - Written
 creation date: 2026-01-26 12:35
 last update: 2026-01-26
 --- 
+
+| Title            | Talk               |
+| ---------------- | ------------------ |
+| Author/Director  | Alison Wood Brooks |
+| Publisher/Studio | Crown              |
+| Completed Date   |                    |
 
 This book is about how to hold great conversations following the T.A.L.K. method. 
 
